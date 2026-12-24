@@ -6,7 +6,14 @@
 <title>الحبيب… كأنك تراه</title>
 <meta name="claude:search" content="موقع تفاعلي لسيرة النبي محمد صلى الله عليه وسلم، يعرض حلقات السلسلة كقصص كاملة بمشاهد مرسومة متحركة. يقرأ الزائر كل فصل، ويتفاعل مع بطاقات وحوارات وسلاسل وخريطة النسب، ويكتب ملاحظاته، ويختبر نفسه في آخر كل حلقة. تصميم بألوان الصحراء والغروب وخطوط عربية.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="icon" href="data:,">
+<link rel="icon" href="icon-192.png">
+<link rel="manifest" href="manifest.webmanifest">
+<meta name="theme-color" content="#1B1310">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<meta name="apple-mobile-web-app-title" content="الحبيب">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Amiri:wght@400;700&family=Noto+Kufi+Arabic:wght@500;700;800&family=Noto+Naskh+Arabic:wght@400;600;700&display=swap">
 <style>
 :root{color-scheme:light dark;--bg:light-dark(#FBF5EA,#1B1310);--card:light-dark(#F3E7D3,#2A1E19);--ink:light-dark(#2A1C15,#F3E8D8);--soft:light-dark(#6E5A4C,#BFAE9C);--dom:#A8452F;--sup:light-dark(#2A1C15,#120C0A);--acc:#E2AE45;--line:light-dark(#E4D3B8,#3E2D25)}
@@ -211,9 +218,10 @@ button:focus-visible,a:focus-visible,textarea:focus-visible{outline:3px solid va
 
 <style>
 footer{background:var(--sup);color:#BFAE9C;padding:28px 0;font-size:15px}
-footer p{margin:0}
+footer p{margin:0}footer .wrap{display:flex;justify-content:space-between;align-items:center;gap:12px 24px;flex-wrap:wrap}footer .by{text-align:left;color:var(--acc);font-family:'Noto Kufi Arabic',Tahoma,sans-serif;font-size:14px;line-height:1.7}footer .by b{display:block;color:#F3E8D8;font-weight:700}@media (max-width:700px){footer .wrap{flex-direction:column;align-items:flex-start}footer .by{text-align:right}footer{padding-bottom:64px}}
 </style>
-<footer><div class="wrap"><p>الحبيب… كأنك تراه · القصص مكتوبة بأسلوب قصصي عن حلقات السلسلة، والمشاهد رسومات رمزية لا تصوّر النبي ﷺ ولا الصحابة.</p></div></footer>
+<footer><div class="wrap"><p>الحبيب… كأنك تراه · القصص مكتوبة بأسلوب قصصي عن حلقات السلسلة، والمشاهد رسومات رمزية لا تصوّر النبي ﷺ ولا الصحابة.</p><p class="by"><b>مصعب موسى الاسود</b>دروس د. هشام عصمت</p></div></footer>
+<script>if('serviceWorker' in navigator&&location.protocol==='https:')addEventListener('load',()=>navigator.serviceWorker.register('/sw.js').catch(()=>{}))</script>
 
 <script src="scenes.js"></script>
 <script src="export.js"></script>
