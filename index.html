@@ -1,0 +1,349 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>الحبيب… كأنك تراه</title>
+<meta name="claude:search" content="موقع تفاعلي لسيرة النبي محمد صلى الله عليه وسلم، يعرض حلقات السلسلة كقصص كاملة بمشاهد مرسومة متحركة. يقرأ الزائر كل فصل، ويتفاعل مع بطاقات وحوارات وسلاسل وخريطة النسب، ويكتب ملاحظاته، ويختبر نفسه في آخر كل حلقة. تصميم بألوان الصحراء والغروب وخطوط عربية.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Amiri:wght@400;700&family=Noto+Kufi+Arabic:wght@500;700;800&family=Noto+Naskh+Arabic:wght@400;600;700&display=swap">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#FBF5EA,#1B1310);--card:light-dark(#F3E7D3,#2A1E19);--ink:light-dark(#2A1C15,#F3E8D8);--soft:light-dark(#6E5A4C,#BFAE9C);--dom:#A8452F;--sup:light-dark(#2A1C15,#120C0A);--acc:#E2AE45;--line:light-dark(#E4D3B8,#3E2D25)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:18px/1.9 'Noto Naskh Arabic',Tahoma,serif;overflow-x:clip}
+h1,h2,h3,.k{font-family:'Noto Kufi Arabic',Tahoma,sans-serif;line-height:1.4}
+a{color:inherit}button{font:inherit;color:inherit;cursor:pointer}
+button:focus-visible,a:focus-visible,textarea:focus-visible{outline:3px solid var(--acc);outline-offset:2px}
+.wrap{max-width:1240px;margin:0 auto;padding:0 20px}
+.scroll{overflow-x:auto}html{scroll-padding-top:120px;scroll-behavior:smooth}
+[hidden]{display:none!important}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+
+<style>
+.top{position:sticky;top:0;z-index:20;background:var(--sup);color:#F3E8D8}
+.top .wrap{display:flex;align-items:center;gap:20px;min-height:64px;flex-wrap:wrap}
+.brand{font-family:'Noto Kufi Arabic',sans-serif;font-weight:800;font-size:20px;text-decoration:none;color:#F3E8D8;flex:1}
+.brand b{color:var(--acc)}
+@media(max-width:600px){.brand{font-size:17px;white-space:nowrap}.nav a{padding:8px 10px;font-size:14px}}
+.nav{display:flex;gap:6px}
+.nav a{text-decoration:none;padding:8px 14px;border-radius:999px;font-family:'Noto Kufi Arabic',sans-serif;font-size:15px}
+.nav a.on,.nav a:hover{background:#ffffff1a;color:var(--acc)}
+</style>
+<header class="top"><div class="wrap">
+<a class="brand" href="#home">الحبيب… <b>كأنك تراه</b></a>
+<nav class="nav"><a href="#home" data-v="home">الحلقات</a><a href="#lessons" data-v="lessons">الدروس</a><a href="#notes" data-v="notes">ورقتي</a></nav>
+</div></header>
+
+<style>
+.hero{position:relative;background:#121326;color:#F3E8D8;min-height:min(78vh,720px);display:grid;align-items:end;overflow:hidden}
+.hero .art{position:absolute;inset:0}
+.hero .art svg{width:100%;height:100%;display:block}
+.hero .wrap{position:relative;width:100%;padding-block:64px 56px}
+.hero .txt{max-width:640px;background:linear-gradient(90deg,transparent,#121326cc 30%);padding:28px 0 28px 40px}
+.hero h1{font-size:clamp(36px,6vw,64px);margin:0 0 8px;line-height:1.15}
+.hero p{font-size:19px;margin:0 0 24px;color:#E9DCC6}
+.btn{display:inline-block;background:var(--acc);color:#2A1C15;font-family:'Noto Kufi Arabic',sans-serif;font-weight:700;text-decoration:none;padding:12px 26px;border-radius:999px;border:0;font-size:16px}
+.btn.ghost{background:transparent;color:inherit;border:2px solid currentColor}
+</style>
+<section id="v-home">
+<div class="hero"><div class="art" id="heroArt"></div>
+<div class="wrap"><div class="txt">
+<h1>الحبيب… كأنك تراه</h1>
+<p>سيرة النبي ﷺ حلقةً حلقة، كقصة كاملة بكل تفاصيلها، بمشاهد مرسومة ومواقف تتفاعل معها، ودروس تطبّقها في حياتك.</p>
+<a class="btn" href="#ep1" id="startBtn">ابدأ الحلقة الأولى</a>
+</div></div></div>
+
+<style>
+.eps{padding:56px 0}
+.eps h2{font-size:32px;margin:0 0 6px}
+.eps .sub{color:var(--soft);margin:0 0 28px}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,340px),1fr));gap:20px}
+.ep{background:var(--card);border-radius:22px;overflow:hidden;text-decoration:none;display:flex;flex-direction:column}
+.ep .pic{height:180px;background:#121326;overflow:hidden}.ep .pic svg{width:100%;height:100%;display:block}
+.ep .b{padding:20px 24px 24px}
+.ep .n{font-family:'Noto Kufi Arabic',sans-serif;color:var(--dom);font-weight:700;font-size:15px}
+.ep h3{font-size:22px;margin:4px 0 8px}
+.ep p{margin:0 0 14px;color:var(--soft);font-size:16px;line-height:1.8}
+.bar{height:8px;background:var(--line);border-radius:9px;overflow:hidden}.bar i{display:block;height:100%;background:var(--dom);width:0}
+.ep small{display:block;margin-top:6px;color:var(--soft);font-size:14px}
+.ep.soon{border:2px dashed var(--line);background:transparent;justify-content:center;align-items:center;text-align:center;padding:40px;min-height:200px;color:var(--soft)}
+</style>
+<div class="eps wrap">
+<h2>الحلقات</h2>
+<p class="sub">كل حلقة كاملة كما رُويت، مقسّمة إلى فصول. تقدّمك يُحفظ على هذا الجهاز.</p>
+<div class="grid" id="epGrid"></div>
+</div>
+</section>
+
+<style>
+.ephead{background:var(--dom);color:#FBF5EA;padding:40px 0 28px}
+.ephead .n{font-family:'Noto Kufi Arabic',sans-serif;font-weight:700;color:#F6D58E}
+.ephead h1{font-size:clamp(30px,4.5vw,48px);margin:4px 0 8px}
+.ephead p{margin:0;max-width:760px;color:#F7E6D4}
+.ephead .meta{display:flex;gap:16px;align-items:center;margin-top:18px;flex-wrap:wrap;font-size:15px}
+.ephead .bar{width:220px;background:#ffffff33}.ephead .bar i{background:var(--acc)}
+.chips{position:sticky;top:64px;z-index:15;background:var(--bg);border-bottom:1px solid var(--line)}
+.chips .wrap{display:flex;gap:8px;padding-block:10px;overflow-x:auto;scrollbar-width:thin}
+.chips button{flex:none;border:1px solid var(--line);background:var(--card);border-radius:999px;padding:6px 14px;font-family:'Noto Kufi Arabic',sans-serif;font-size:14px;min-height:40px}
+.chips button.done{border-color:var(--dom);color:var(--dom)}
+.chips button.cur{background:var(--dom);color:#FBF5EA;border-color:var(--dom)}
+</style>
+<section id="v-ep" hidden>
+<div class="ephead"><div class="wrap">
+<div class="n" id="epNum"></div><h1 id="epTitle"></h1><p id="epSum"></p>
+<div class="meta"><div class="bar"><i id="epBar"></i></div><span id="epPct"></span><a href="#" id="epSrc" style="color:#F6D58E">شاهد الحلقة الأصلية</a></div>
+</div></div>
+<div class="chips"><div class="wrap" id="chips"></div></div>
+
+<style>
+.chap{padding:48px 0;border-bottom:1px solid var(--line)}
+.chap .wrap{max-width:900px}
+.chap .k{color:var(--dom);font-weight:700;font-size:15px;margin:0}
+.chap h2{font-size:clamp(26px,3.6vw,36px);margin:4px 0 24px}
+.scene{margin:0 0 28px;border-radius:24px;overflow:hidden;background:#121326;aspect-ratio:16/8}
+.scene svg{width:100%;height:100%;display:block}
+.scene.tall{aspect-ratio:auto;height:min(420px,90vw);background:#121326}
+.cap{margin:-18px 0 26px;font-size:15px;color:var(--soft);text-align:center}
+.chap p.t{margin:0 0 18px;text-align:justify}
+.verse{font-family:'Amiri',serif;font-size:24px;line-height:2;background:var(--card);border-right:5px solid var(--acc);border-radius:16px;padding:16px 24px;margin:0 0 20px;color:light-dark(#5A3A0A,#F3DDB0)}
+.lessonbox{background:var(--sup);color:#F3E8D8;border-radius:20px;padding:22px 28px;margin:8px 0 24px}
+.lessonbox .k{color:var(--acc)}
+.lessonbox p{margin:4px 0 0;font-family:'Noto Kufi Arabic',sans-serif;font-size:20px;font-weight:700;line-height:1.6}
+.paper{margin-top:28px;background:var(--card);border-radius:18px;padding:18px 22px}
+.paper label{font-family:'Noto Kufi Arabic',sans-serif;font-size:15px;font-weight:700;display:block;margin-bottom:8px}
+.paper textarea{width:100%;min-height:90px;border:1px solid var(--line);border-radius:12px;background:var(--bg);color:var(--ink);font:16px/1.8 'Noto Naskh Arabic',serif;padding:10px 14px;resize:vertical}
+.paper .row{display:flex;justify-content:space-between;align-items:center;margin-top:10px;gap:12px;flex-wrap:wrap}
+.check{display:flex;gap:10px;align-items:center;font-family:'Noto Kufi Arabic',sans-serif;font-size:15px;background:none;border:2px solid var(--dom);color:var(--dom);border-radius:999px;padding:8px 18px;min-height:44px}
+.check.on{background:var(--dom);color:#FBF5EA}
+.saved{font-size:14px;color:var(--soft)}
+</style>
+<div id="chapters"></div>
+<style>
+.exp{background:var(--sup);color:#F3E8D8;padding:44px 0}
+.exp .wrap{max-width:900px}
+.exp h2{font-size:28px;margin:0 0 6px;color:var(--acc)}
+.exp p{margin:0 0 18px;color:#D9CBB6}
+.exp .row{display:flex;gap:12px;flex-wrap:wrap;align-items:center}
+.exp .btn{min-height:48px}
+.exp .btn.ghost{color:#F3E8D8}
+.exp .st{font-size:15px;color:#D9CBB6;min-height:1.6em;margin-top:12px}
+.exp .bar{background:#ffffff22;max-width:420px;margin-top:8px}.exp .bar i{background:var(--acc)}
+</style>
+<section class="exp"><div class="wrap">
+<h2>خذ الحلقة معك</h2>
+<p>صدّر الحلقة كاملة بتصميم الشرائح: الغلاف، والمشاهد، والقصة كلها، والدروس، والأسئلة. ملف PDF للقراءة والطباعة، أو PowerPoint للعرض مع ملاحظات المتحدث.</p>
+<div class="row"><button class="btn" data-exp="pdf">تحميل PDF</button><button class="btn ghost" data-exp="pptx">تحميل PowerPoint</button></div>
+<div class="bar" hidden id="expBar"><i id="expFill"></i></div>
+<p class="st" id="expSt" aria-live="polite"></p>
+</div></section>
+<div class="wrap" style="padding:32px 20px 64px;display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap">
+<a class="btn ghost" href="#home">كل الحلقات</a><a class="btn" href="#lessons">دروس الحلقات</a>
+</div>
+</section>
+
+<style>
+.w{background:var(--card);border-radius:22px;padding:22px 24px;margin:8px 0 24px}
+.w h3{font-size:18px;margin:0 0 14px;color:var(--dom)}
+.rv{display:grid;gap:10px}
+.rv button{text-align:start;background:var(--bg);border:1px solid var(--line);border-radius:14px;padding:12px 18px;min-height:48px;font-family:'Noto Kufi Arabic',sans-serif;font-size:16px}
+.rv button span{display:block;font-family:'Noto Naskh Arabic',serif;font-size:17px;color:var(--soft);max-height:0;overflow:hidden;transition:max-height .4s}
+.rv button.on span{max-height:200px;margin-top:6px;color:var(--ink)}
+.rv button.on{border-color:var(--acc)}
+.ch{display:flex;flex-wrap:wrap;gap:10px;align-items:center}
+.ch .s{background:var(--bg);border:1px solid var(--line);border-radius:14px;padding:10px 16px;font-family:'Noto Kufi Arabic',sans-serif;font-size:15px;opacity:.25;transition:opacity .4s,transform .4s;transform:translateY(6px)}
+.ch .s.on{opacity:1;transform:none;border-color:var(--acc)}
+.ch .s.last.on{background:var(--dom);color:#FBF5EA;border-color:var(--dom)}
+.ch i{font-style:normal;color:var(--acc);font-size:22px}
+.fl{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,200px),1fr));gap:12px}
+.fl button{border:0;border-radius:16px;min-height:130px;padding:16px;background:var(--sup);color:#F3E8D8;font-family:'Noto Kufi Arabic',sans-serif;font-size:18px;font-weight:700;transition:background .3s}
+.fl button span{display:none;font-family:'Noto Naskh Arabic',serif;font-weight:400;font-size:16px;line-height:1.7}
+.fl button.on{background:var(--acc);color:#2A1C15}.fl button.on b{display:block;font-size:14px;margin-bottom:6px}.fl button.on span{display:block}
+.tg{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+@media(max-width:600px){.tg{grid-template-columns:1fr}}
+.tg div{border-radius:16px;padding:18px 20px;background:var(--bg);transition:opacity .4s}
+.tg div h4{font-family:'Noto Kufi Arabic',sans-serif;margin:0 0 6px}
+.tg .off{opacity:.25}
+.lin{display:flex;flex-wrap:wrap;gap:8px}
+.lin button{border:1px solid var(--line);background:var(--bg);border-radius:999px;padding:6px 16px;font-family:'Noto Kufi Arabic',sans-serif;font-size:16px;min-height:44px}
+.lin button:first-child{background:var(--acc);color:#2A1C15;border-color:var(--acc)}
+.lin button.on{outline:2px solid var(--dom)}
+.lin i{font-style:normal;color:var(--soft);align-self:center;font-size:14px}
+.note{margin-top:14px;min-height:2em;color:var(--ink)}
+.qa{display:grid;gap:8px}.qa div{display:grid;grid-template-columns:1fr 1fr;gap:12px;background:var(--bg);border-radius:12px;padding:10px 16px}
+.qa b{font-family:'Noto Kufi Arabic',sans-serif;font-size:15px}.qa span{color:var(--dom);font-weight:700}
+.bars div{margin:0 0 12px}.bars .bt{display:flex;justify-content:space-between;font-size:15px;font-family:'Noto Kufi Arabic',sans-serif}
+.bars .bb{height:28px;background:var(--bg);border-radius:8px;overflow:hidden}.bars .bb i{display:block;height:100%;background:var(--dom);width:0;transition:width 1.4s}
+.qz .q{margin:0 0 18px}.qz .q p{font-family:'Noto Kufi Arabic',sans-serif;font-size:16px;margin:0 0 8px}
+.qz .o{display:flex;flex-wrap:wrap;gap:8px}.qz .o button{border:1px solid var(--line);background:var(--bg);border-radius:12px;padding:8px 16px;min-height:44px}
+.qz .o button.ok{background:#2F7A55;color:#fff;border-color:#2F7A55}.qz .o button.no{background:var(--dom);color:#fff;border-color:var(--dom)}
+.calc{display:flex;flex-wrap:wrap;gap:16px;align-items:center}
+.calc input{width:90px;font-size:18px;padding:8px 10px;border-radius:10px;border:1px solid var(--line);background:var(--bg);color:var(--ink);text-align:center}
+.calc .big{font-family:'Noto Kufi Arabic',sans-serif;font-size:28px;font-weight:800;color:var(--dom)}
+.lot{display:flex;flex-wrap:wrap;gap:6px;margin:0 0 12px}.lot span{background:var(--acc);color:#2A1C15;border-radius:8px;padding:2px 10px;font-family:'Noto Kufi Arabic',sans-serif;font-size:14px}
+.lot b{background:var(--dom);color:#fff;border-radius:8px;padding:2px 12px;font-family:'Noto Kufi Arabic',sans-serif;font-size:14px}
+.tl{display:grid;gap:10px}.tl .r{display:grid;grid-template-columns:minmax(0,1fr);gap:4px}.tl .r span{font-size:15px;font-family:'Noto Kufi Arabic',sans-serif}
+.tl .tr{position:relative;height:24px;background:var(--bg);border-radius:8px}.tl .tr i{position:absolute;top:0;bottom:0;background:var(--dom);border-radius:8px;opacity:.9}.tl .tr em{position:absolute;top:2px;font-style:normal;font-size:13px;color:#fff;padding:0 8px;white-space:nowrap}
+.tl .ax{display:flex;justify-content:space-between;font-size:13px;color:var(--soft)}
+.mini{background:var(--bg);border:1px solid var(--line);border-radius:999px;padding:6px 16px;min-height:40px;font-family:'Noto Kufi Arabic',sans-serif;font-size:14px}
+</style>
+
+<style>
+.page{padding:48px 0 72px}.page h1{font-size:clamp(30px,4vw,44px);margin:0 0 8px}.page .sub{color:var(--soft);margin:0 0 28px}
+.ls{display:grid;gap:14px}.ls div{background:var(--card);border-radius:18px;padding:18px 24px;display:flex;gap:18px;align-items:baseline}
+.ls b{font-family:'Noto Kufi Arabic',sans-serif;font-size:34px;color:var(--dom);flex:none}
+.ls p{margin:0;font-family:'Noto Kufi Arabic',sans-serif;font-size:19px;line-height:1.6}.ls small{display:block;color:var(--soft);font-family:'Noto Naskh Arabic',serif;font-size:15px}
+.nt{background:var(--card);border-radius:18px;padding:16px 22px;margin:0 0 12px}.nt h3{font-size:16px;margin:0;color:var(--dom)}.nt p{margin:6px 0 0;white-space:pre-wrap}
+</style>
+<section id="v-lessons" class="page" hidden><div class="wrap">
+<h1>دروس الحلقات</h1><p class="sub">الدروس العملية من كل حلقة، لتطبّقها وتبلّغها لمن حولك.</p>
+<div class="ls" id="lsList"></div>
+</div></section>
+<section id="v-notes" class="page" hidden><div class="wrap">
+<h1>ورقتي</h1><p class="sub">كل ما كتبته في «ورقة وقلم» داخل الحلقات. محفوظ على هذا الجهاز فقط.</p>
+<p><button class="mini" id="copyNotes">نسخ كل الملاحظات</button> <span class="saved" id="copyMsg"></span></p>
+<div id="ntList"></div>
+</div></section>
+
+<style>
+footer{background:var(--sup);color:#BFAE9C;padding:28px 0;font-size:15px}
+footer p{margin:0}
+</style>
+<footer><div class="wrap"><p>الحبيب… كأنك تراه · القصص مكتوبة بأسلوب قصصي عن حلقات السلسلة، والمشاهد رسومات رمزية لا تصوّر النبي ﷺ ولا الصحابة.</p></div></footer>
+
+<script src="scenes.js"></script>
+<script src="export.js"></script>
+<script src="episodes/ep1.js"></script>
+<script src="episodes/ep2.js"></script>
+<script src="episodes/ep3.js"></script>
+<script src="episodes/ep4.js"></script>
+<script src="episodes/ep5.js"></script>
+<script src="episodes/ep6.js"></script>
+<script src="episodes/ep7.js"></script>
+<script src="episodes/ep8.js"></script>
+<script src="episodes/ep9.js"></script>
+<script src="episodes/ep10.js"></script>
+<script>
+{
+const $=s=>document.querySelector(s), esc=t=>String(t).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const EPS=window.EPISODES||[], SC=window.SCENES||{};
+const KEY='habib-v1';
+let st={notes:{},done:{}};
+try{Object.assign(st,JSON.parse(localStorage.getItem(KEY)||'{}'))}catch(e){}
+const save=()=>{try{localStorage.setItem(KEY,JSON.stringify(st))}catch(e){};window.claude?.hot?.snapshot?.(()=>st)};
+const pct=ep=>Math.round(100*ep.chapters.filter(c=>st.done[ep.id+'/'+c.id]).length/ep.chapters.length);
+
+let sn=0;
+const scene=k=>{const v=SC[k];if(!v)return '';const n=++sn;return v.replace(/id="([^"]+)"/g,'id="$1-i'+n+'"').replace(/url\(#([^)]+)\)/g,'url(#$1-i'+n+')').replace(/href="#([^"]+)"/g,'href="#$1-i'+n+'"')};
+$('#heroArt').innerHTML=scene('cover');
+
+function home(){
+  $('#epGrid').innerHTML=EPS.map(ep=>`<a class="ep" href="#${ep.id}"><div class="pic">${scene(ep.chapters[0].scene)}</div><div class="b"><div class="n">الحلقة ${ep.num}</div><h3>${esc(ep.title)}</h3><p>${esc(ep.summary)}</p><div class="bar"><i style="width:${pct(ep)}%"></i></div><small>${pct(ep)}% · ${ep.chapters.length} فصلاً</small></div></a>`).join('')
+  +`<div class="ep soon"><p class="k">الحلقات القادمة تُضاف هنا تباعاً</p></div>`;
+  const nxt=EPS.find(e=>pct(e)<100)||EPS[0]; if(nxt){$('#startBtn').href='#'+nxt.id;$('#startBtn').textContent=pct(nxt)>0?'تابع من حيث توقفت':'ابدأ الحلقة '+(['','الأولى','الثانية','الثالثة','الرابعة','الخامسة','السادسة','السابعة','الثامنة','التاسعة','العاشرة'][nxt.num]||nxt.num)}
+}
+
+const W={
+reveal:w=>`<div class="rv">${w.items.map(([q,a])=>`<button aria-expanded="false">${esc(q)}<span>${esc(a)}</span></button>`).join('')}</div>`,
+chain:w=>`<div class="ch">${w.items.map((s,i)=>`${i?'<i>←</i>':''}<div class="s${i==w.items.length-1?' last':''}${i==0?' on':''}">${esc(s)}</div>`).join('')}</div><p style="margin:14px 0 0"><button class="mini" data-next>التالي</button> <button class="mini" data-reset>من جديد</button></p>`,
+flip:w=>`<div class="fl">${w.items.map(([a,b])=>`<button aria-pressed="false"><b>${esc(a)}</b><span>${esc(b)}</span></button>`).join('')}</div>`,
+toggle:w=>`<div class="tg"><div><h4>${esc(w.a[0])}</h4>${esc(w.a[1])}</div><div class="off"><h4>${esc(w.b[0])}</h4>${esc(w.b[1])}</div></div><p style="margin:14px 0 0"><button class="mini" data-tog>بدّل</button></p>`,
+lineage:w=>`<div class="lin">${w.items.map(([n,t],i)=>`<button data-t="${esc(t||'كل واحد منهم ابنُ الذي يليه في هذه السلسلة')}">${esc(n)}</button>`).join(`<i>${esc(w.sep??'بن')}</i>`)}</div><p class="note">${esc(w.note??'كل واحد ابنُ الذي يليه، وفِهر من أبناء إسماعيل بن إبراهيم عليهما السلام.')}</p>`,
+steps:w=>`<div class="qa">${w.items.map(([q,a],i)=>`<div ${i?'hidden':''}><b>${esc(q)}</b><span>${esc(a)}</span></div>`).join('')}<div hidden style="grid-template-columns:1fr;background:var(--sup);color:#F3E8D8"><b>${esc(w.end)}</b></div></div><p style="margin:14px 0 0"><button class="mini" data-step>السؤال التالي</button></p>`,
+bars:w=>{const m=Math.max(...w.items.map(x=>x[1]));return `<div class="bars">${w.items.map(([n,v])=>`<div><div class="bt"><span>${esc(n)}</span><span>${v.toLocaleString('ar-EG')} ${esc(w.unit)}</span></div><div class="bb"><i data-w="${100*v/m}"></i></div></div>`).join('')}</div>`},
+choice:w=>w.items.map(([q,a,b,why],i)=>`<div class="qz"><div class="q"><p>${esc(q)}</p><div class="o"><button data-c="1">${esc(a)}</button><button data-c="0">${esc(b)}</button></div><p class="note" hidden>${esc(why)}</p></div></div>`).join(''),
+quran:()=>`<div class="calc"><label>كم ربعاً تحفظ في الأسبوع؟ <input id="qr" type="number" min="1" max="40" value="1" inputmode="numeric"></label><label>عمرك الآن؟ <input id="qa" type="number" min="5" max="90" value="20" inputmode="numeric"></label></div><p class="note"><span class="big" id="qo"></span></p>`,
+lots:w=>`<div class="lot" data-n="${w.start}"></div><p class="note" aria-live="polite">القرعة بين عبد الله وبين ${w.start} من الإبل.</p><p style="margin:10px 0 0"><button class="btn" data-lot="${w.step}" data-end="${w.end}" data-start="${w.start}">اسحب القرعة</button> <button class="mini" data-lotreset>من جديد</button></p>`,
+timeline:w=>`<div class="tl">${w.items.map(([n,a,b])=>`<div class="r"><span>${esc(n)}</span><div class="tr"><i style="right:${100*a/w.max}%;width:${Math.max(2,100*(b-a)/w.max)}%"></i></div></div>`).join('')}<div class="ax"><span>الولادة</span><span>${Math.round(w.max/2)} ${esc(w.unit)}</span><span>${w.max} ${esc(w.unit)}</span></div></div>`,
+quiz:(w,ep)=>`<div class="qz">${ep.quiz.map(([q,o,c],i)=>{const idx=o.map((_,k)=>k).sort(()=>Math.random()-.5);return `<div class="q"><p>${i+1}. ${esc(q)}</p><div class="o">${idx.map(k=>`<button data-ok="${k===c?1:0}">${esc(o[k])}</button>`).join('')}</div></div>`}).join('')}<p class="note k" id="qzScore"></p></div>`
+};
+const titles={quran:'احسبها بنفسك: متى تختم القرآن؟',quiz:'اختبر نفسك في الحلقة'};
+
+function para(p){return p.startsWith('V|')?`<p class="verse">${esc(p.slice(2))}</p>`:`<p class="t">${esc(p)}</p>`}
+
+let cur=null;
+function episode(ep){
+  cur=ep;
+  $('#epNum').textContent='الحلقة '+ep.num;$('#epTitle').textContent=ep.title;$('#epSum').textContent=ep.summary;$('#epSrc').href=ep.source;
+  $('#chips').innerHTML=ep.chapters.map(c=>`<button data-go="${c.id}">${esc(c.short)}</button>`).join('');
+  $('#chapters').innerHTML=ep.chapters.map(c=>{
+    const w=c.widget, k=ep.id+'/'+c.id;
+    return `<article class="chap" id="c-${c.id}"><div class="wrap">
+    <p class="k">${esc(c.title.split('·')[0])}</p><h2>${esc((c.title.split('·')[1]||c.title).trim())}</h2>
+    ${c.scene&&SC[c.scene]&&c.id!=='intro'?`<div class="scene${['angels','world','makkah','sifa','route'].includes(c.scene)?' tall':''}">${scene(c.scene)}</div>${c.caption?`<p class="cap">${esc(c.caption)}</p>`:''}`:''}
+    ${c.paras.map(para).join('')}
+    ${c.lesson?`<div class="lessonbox"><p class="k">الدرس</p><p>${esc(c.lesson)}</p></div>`:''}
+    ${w?`<div class="w" data-w="${w.type}"><h3>${esc(w.title||titles[w.type]||'')}</h3>${W[w.type](w,ep)}</div>`:''}
+    <div class="paper"><label for="n-${c.id}">ورقة وقلم: ماذا استفدت من هذا الجزء؟</label>
+    <textarea id="n-${c.id}" data-k="${k}" placeholder="اكتب فائدة أو اثنتين لتطبّقها وتقولها لمن حولك">${esc(st.notes[k]||'')}</textarea>
+    <div class="row"><button class="check${st.done[k]?' on':''}" data-done="${k}" aria-pressed="${!!st.done[k]}">${st.done[k]?'✓ قرأت هذا الفصل':'أنهيت هذا الفصل'}</button><span class="saved" id="s-${c.id}"></span></div></div>
+    </div></article>`}).join('');
+  calc(); prog(); observe(); document.querySelectorAll('.lot').forEach(drawLot);
+}
+function prog(){if(!cur)return;const p=pct(cur);$('#epBar').style.width=p+'%';$('#epPct').textContent=p+'% مكتمل';
+  document.querySelectorAll('#chips button').forEach(b=>b.classList.toggle('done',!!st.done[cur.id+'/'+b.dataset.go]))}
+function calc(){const r=$('#qr'),a=$('#qa');if(!r)return;const w=Math.ceil(240/Math.max(1,+r.value||1)),y=w/52;
+  $('#qo').textContent=`تختم في ${w.toLocaleString('ar-EG')} أسبوعاً (≈ ${y.toFixed(1)} سنة)، وعمرك عندها ${Math.ceil((+a.value||0)+y)} سنة`}
+
+function drawLot(el){const n=+el.dataset.n;el.innerHTML='<b>عبد الله</b>'+Array.from({length:n/10},(_,i)=>`<span>🐪 ${(i+1)*10}</span>`).join('')}
+let io;
+function observe(){io?.disconnect();io=new IntersectionObserver(es=>{es.forEach(e=>{if(!e.isIntersecting)return;
+  const id=e.target.id.slice(2);document.querySelectorAll('#chips button').forEach(b=>{const on=b.dataset.go===id;b.classList.toggle('cur',on);if(on)b.scrollIntoView({block:'nearest',inline:'center'})});
+  e.target.querySelectorAll('.bb i').forEach(i=>i.style.width=i.dataset.w+'%')})},{rootMargin:'-40% 0px -55% 0px'});
+  document.querySelectorAll('.chap').forEach(c=>io.observe(c))}
+
+document.addEventListener('click',e=>{
+  const t=e.target.closest('button');if(!t)return;
+  if(t.dataset.exp){if(!cur||!window.HabibExport)return;const bs=document.querySelectorAll('[data-exp]');bs.forEach(b=>b.disabled=true);
+    $('#expBar').hidden=false;$('#expFill').style.width='0';$('#expSt').textContent='جارٍ تجهيز الشرائح…';
+    HabibExport.run(t.dataset.exp,cur,SC,(i,n)=>{$('#expFill').style.width=(100*i/n)+'%';$('#expSt').textContent=`جارٍ رسم الشريحة ${i} من ${n}…`})
+    .then(()=>{$('#expSt').textContent='جاهز ✓ تم تجهيز الملف للحفظ.'})
+    .catch(e=>{$('#expSt').textContent=e&&e.code==='declined'?'أُلغي الحفظ.':(e&&e.code==='rate_limited'?'هناك نافذة حفظ مفتوحة، حاول بعد لحظة.':(e&&/unavailable|host_unavailable|not_granted/.test(e.code||'')?'الحفظ غير متاح هنا؛ افتح الموقع في المتصفح على الكمبيوتر.':'تعذّر التصدير: '+((e&&e.message)||'')))})
+    .finally(()=>{bs.forEach(b=>b.disabled=false)});return}
+  if(t.dataset.go){$('#c-'+t.dataset.go)?.scrollIntoView();return}
+  if(t.closest('.rv')){t.classList.toggle('on');t.setAttribute('aria-expanded',t.classList.contains('on'));return}
+  if(t.closest('.fl')){t.classList.toggle('on');t.setAttribute('aria-pressed',t.classList.contains('on'));return}
+  const w=t.closest('.w');
+  if(t.dataset.next!==undefined){const n=w.querySelector('.s:not(.on)');n?.classList.add('on');return}
+  if(t.dataset.reset!==undefined){w.querySelectorAll('.s').forEach((s,i)=>s.classList.toggle('on',i==0));return}
+  if(t.dataset.tog!==undefined){w.querySelectorAll('.tg div').forEach(d=>d.classList.toggle('off'));return}
+  if(t.dataset.step!==undefined){const n=w.querySelector('.qa div[hidden]');if(n)n.hidden=false;if(!w.querySelector('.qa div[hidden]'))t.hidden=true;return}
+  if(t.closest('.lin')){w.querySelectorAll('.lin button').forEach(b=>b.classList.toggle('on',b===t));w.querySelector('.note').textContent=t.textContent+': '+t.dataset.t;return}
+  if(t.dataset.c!==undefined){const q=t.closest('.q');q.querySelectorAll('button').forEach(b=>b.classList.remove('ok','no'));t.classList.add(t.dataset.c==1?'ok':'no');q.querySelector('.note').hidden=false;return}
+  if(t.dataset.ok!==undefined){const q=t.closest('.q');if(q.dataset.a)return;q.dataset.a=t.dataset.ok;t.classList.add(t.dataset.ok==1?'ok':'no');
+    if(t.dataset.ok!=1)q.querySelector('[data-ok="1"]').classList.add('ok');
+    const all=[...w.querySelectorAll('.q')],ans=all.filter(x=>x.dataset.a);if(ans.length===all.length)$('#qzScore').textContent=`نتيجتك: ${ans.filter(x=>x.dataset.a==1).length} من ${all.length}`;return}
+  if(t.dataset.lot){const el=w.querySelector('.lot'),nt=w.querySelector('.note');let n=+el.dataset.n;const end=+t.dataset.end;
+    if(n<end){nt.textContent=`وقعت القرعة على عبد الله! فزادوا ${t.dataset.lot} من الإبل.`;n+=+t.dataset.lot;el.dataset.n=n;drawLot(el);if(n===end)nt.textContent+=` صارت القرعة بينه وبين ${end} من الإبل… اسحب مرة أخيرة.`}
+    else{nt.textContent=`وقعت القرعة على الإبل! فُدي عبد الله، أبو النبي ﷺ، بمئةٍ من الإبل.`;t.hidden=true}return}
+  if(t.dataset.lotreset!==undefined){const b=w.querySelector('[data-lot]'),el=w.querySelector('.lot');el.dataset.n=b.dataset.start;drawLot(el);b.hidden=false;w.querySelector('.note').textContent=`القرعة بين عبد الله وبين ${b.dataset.start} من الإبل.`;return}
+  if(t.dataset.done){st.done[t.dataset.done]=!st.done[t.dataset.done];t.classList.toggle('on');t.setAttribute('aria-pressed',!!st.done[t.dataset.done]);t.textContent=st.done[t.dataset.done]?'✓ قرأت هذا الفصل':'أنهيت هذا الفصل';save();prog();return}
+});
+let tm;
+document.addEventListener('input',e=>{const a=e.target;if(a.id==='qr'||a.id==='qa'){calc();return}
+  if(a.dataset.k){st.notes[a.dataset.k]=a.value;clearTimeout(tm);tm=setTimeout(()=>{save();const s=$('#s-'+a.id.slice(2));if(s)s.textContent='حُفظت ✓'},400)}});
+
+function lessons(){$('#lsList').innerHTML=EPS.flatMap(ep=>ep.lessons.map((l,i)=>`<div><b>${(i+1).toLocaleString('ar-EG')}</b><p>${esc(l)}<small>الحلقة ${ep.num}: ${esc(ep.title)}</small></p></div>`)).join('')}
+function notes(){const items=[];EPS.forEach(ep=>ep.chapters.forEach(c=>{const v=st.notes[ep.id+'/'+c.id];if(v&&v.trim())items.push([`الحلقة ${ep.num} · ${c.short}`,v])}));
+  $('#ntList').innerHTML=items.length?items.map(([h,v])=>`<div class="nt"><h3>${esc(h)}</h3><p>${esc(v)}</p></div>`).join(''):'<p class="sub">لم تكتب شيئاً بعد. افتح أي حلقة واكتب في «ورقة وقلم» أسفل كل فصل.</p>';return items}
+$('#copyNotes').addEventListener('click',async()=>{const t=notes().map(([h,v])=>h+'\n'+v).join('\n\n');try{await navigator.clipboard.writeText(t);$('#copyMsg').textContent='نُسخت ✓'}catch(e){$('#copyMsg').textContent='تعذّر النسخ'}});
+
+function route(){
+  const h=location.hash.slice(1)||'home', ep=EPS.find(x=>x.id===h);
+  const v=ep?'ep':(['lessons','notes'].includes(h)?h:'home');
+  ['home','ep','lessons','notes'].forEach(n=>$('#v-'+n).hidden=n!==v);
+  document.querySelectorAll('.nav a').forEach(a=>a.classList.toggle('on',a.dataset.v===(v==='ep'?'home':v)));
+  if(v==='home')home(); if(v==='ep'&&cur!==ep)episode(ep); if(v==='lessons')lessons(); if(v==='notes')notes();
+  window.scrollTo(0,0);
+}
+addEventListener('hashchange',route);
+const start=d=>{if(d&&d.notes)st=d;route()};
+window.claude?.hot?.ready?window.claude.hot.ready(start):start(window.claude?.hot?.data);
+}
+</script>
+</body>
+</html>
